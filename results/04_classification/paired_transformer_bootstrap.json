@@ -1,0 +1,24 @@
+{
+  "metrics": [
+    "macro_f1",
+    "micro_f1"
+  ],
+  "difference": [
+    0.13150772905856567,
+    0.18191043344893054
+  ],
+  "ci_95": [
+    [
+      0.10427822292683317,
+      0.16287316526028353
+    ],
+    [
+      0.15554763237784994,
+      0.2037034282955452
+    ]
+  ],
+  "resamples": 10000,
+  "seed": 42,
+  "episodes": 14,
+  "limitation": "Episode resampling quantifies test-set variation for these fixed model runs, not training-seed variation or accuracy against human gold."
+}

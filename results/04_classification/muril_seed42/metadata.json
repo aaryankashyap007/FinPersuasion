@@ -1,0 +1,74 @@
+{
+  "model": "google/muril-base-cased",
+  "seed": 42,
+  "best_epoch": 3,
+  "epochs": 3,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 16,
+  "max_length": 512,
+  "lr": 2e-05,
+  "weight_decay": 0.01,
+  "positive_weights": {
+    "benefit_framing": 3.2799075848243056,
+    "contrast": 2.9377965093006253,
+    "direct_address": 1.1527971098465628,
+    "empathy": 4.345410348070411,
+    "hedging": 3.4841121441703162,
+    "high_certainty": 6.519541761409391,
+    "knowledge_limitation": 6.519541761409391,
+    "necessity_modality": 3.025084910602694,
+    "numerical_reasoning": 3.067776949397627,
+    "risk_framing": 4.228967945512225,
+    "scenario_assumption": 2.6417535442614413,
+    "technical_terminology": 1.4099111077345423
+  },
+  "truncation": {
+    "train": {
+      "turns": 5089,
+      "truncated": 50,
+      "max_tokens": 1414
+    },
+    "dev": {
+      "turns": 1052,
+      "truncated": 11,
+      "max_tokens": 1713
+    },
+    "test": {
+      "turns": 1133,
+      "truncated": 16,
+      "max_tokens": 1076
+    }
+  },
+  "labels": [
+    "benefit_framing",
+    "contrast",
+    "direct_address",
+    "empathy",
+    "hedging",
+    "high_certainty",
+    "knowledge_limitation",
+    "necessity_modality",
+    "numerical_reasoning",
+    "risk_framing",
+    "scenario_assumption",
+    "technical_terminology"
+  ],
+  "data_sha256": "a62c14d3df651949da35e74f9ec7c0f801edce5e37cdfa298d838a9bfe10d0f8",
+  "split_sha256": "aafb8c59c36b5fcbc67a35859af9940b9007b5984b8ef59a812b65b90a72086b",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "sklearn": "1.6.1",
+  "gpu": "Tesla T4",
+  "smoke": false,
+  "model_revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+  "reference": "silver_unverified",
+  "macro_f1_ci": [
+    0.44832916532827877,
+    0.5229961492847531
+  ],
+  "micro_f1_ci": [
+    0.5532243241173317,
+    0.5953834641091804
+  ]
+}

@@ -1,0 +1,10 @@
+# Guest-response audit: extraction only
+
+Private research material; do not redistribute transcript text without clearance. This is a new extraction from compact v2, not a recovery of the historical response annotations. The initial candidate universe is reconstructed from all ordered source records, requiring eligible adjacent host-advice and guest interview records within the same episode; intervening ineligible records are not skipped. No response outcomes are inferred by the script. The review hint is only a deterministic exact phrase match, not an outcome label. No feature labels are displayed during response review.
+
+## Proposed coding protocol (not historical protocol)
+Read both texts and code the guest response, not the advice. Use mutually exclusive codes: intention (explicit prospective action), understanding (explicit reported learning or understanding), endorsement (substantive evaluation of a recommendation), confidence (explicit increased confidence), reconsideration (explicit revision of a prior view or plan), other (acknowledgment, factual answer, question, objection or unrelated reply without one of the five substantive positive categories), uncertain (uninterpretable/corrupt reply, role uncertainty, or insufficient context). If two positive codes are plausible, record the primary explicit act and note the alternative. Do not infer actual compliance or financial behavior. Preserve evidence substrings and reasons; when uncertain, do not force a code. Review every pair, even exact acknowledgment hints. Keep reviewers blind to host linguistic labels during coding. A subsequent statistical analysis must join host feature labels by episode and turn ID, mask uncertainty, distinguish raw and adjusted estimates and report uncertainty, and avoid causal claims.
+
+The handoff's 325 assessable pairs and 20 positives have not been reproduced. This archive contains no newly adjudicated response labels or association results.
+
+Run: python -m analysis.guest_replies PATH_TO_COMPACT_V2_ZIP --out runs/pairs_for_review.csv

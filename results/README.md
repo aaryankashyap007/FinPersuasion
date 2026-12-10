@@ -1,0 +1,2 @@
+# Saved reference results
+Aggregate tables and publication-style figures from the internal results package. These are not new training runs. Row-level judgments, predictions, episode maps and transcripts are excluded from the public package. The statistical audit is a documented reconstruction. Human audit metrics are single-researcher agreement, and archived classifier scores use silver labels. Guest replies are extraction counts only. `figures/figure_index.csv` maps plots to source tables. See the root README and `docs/PROVENANCE.md` for reproduction instructions.

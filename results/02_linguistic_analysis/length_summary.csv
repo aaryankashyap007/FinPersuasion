@@ -1,0 +1,3 @@
+group,count,mean_words,median_words,p05,p95,min_words,max_words,restricted_16_75
+Advice,677,176.15952732644018,115.0,16.0,593.5999999999998,1,1411,195
+Non-advice,3183,23.890983349041786,14.0,1.0,75.0,1,405,1318

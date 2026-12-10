@@ -1,0 +1,14 @@
+{
+  "full_episodes": 93,
+  "full_segments": 8211,
+  "screened_segments": 7274,
+  "screened_host": 3954,
+  "screened_guest": 3320,
+  "host_advice": 677,
+  "host_nonadvice": 3183,
+  "host_unassessable_advice": 94,
+  "evidence_spans": 11529,
+  "offset_mismatches": 0,
+  "duplicate_episode_turn_keys": 0,
+  "positive_uncertain_overlap": 0
+}

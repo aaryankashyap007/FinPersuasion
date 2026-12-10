@@ -1,0 +1,30 @@
+# Secrets (create .env locally; never commit)
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*token.json
+# Private material and generated outputs
+/data/*
+!/data/README.md
+/runs/*
+!/runs/README.md
+/private/
+*.jsonl
+*.xlsx
+*.zip
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.mp4
+*.pt
+*.safetensors
+*.ckpt
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store

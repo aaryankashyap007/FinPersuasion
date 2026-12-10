@@ -1,0 +1,10 @@
+{
+  "advice": 677,
+  "pairs": 409,
+  "episodes": 87,
+  "short": 194,
+  "hints": {
+    "context_review": 340,
+    "exact_short_acknowledgment": 69
+  }
+}

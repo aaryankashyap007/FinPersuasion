@@ -1,0 +1,5 @@
+Reconstructed statistical audit, 9 December 2026. Not the recovered original analysis.
+Inputs: FinPersuasion HF Compact v2 ZIP. No transcript text included in outputs.
+Dependencies: numpy, pandas, statsmodels, patsy.
+Run: python -m analysis.adjusted path/to/compact_v2.zip --out runs/adjusted
+Model: linear probability model per feature, 4-df cubic B-splines for log(1+whitespace word count) and relative position, episode fixed effects; cluster-robust standard errors by episode, t-based intervals; Holm correction across 12 features separately within each analysis. Intervals are pointwise, not simultaneous. Uncertain feature labels masked. Position index starts at 0 within screened episode, divided by screened episode length. The sensitivity analysis restricts length to the intersection of group-wise 5th--95th percentile ranges (16--75 words). This choice is a new diagnostic, not a recovered original protocol. Associations are observational and based on silver labels. No human validation is demonstrated by this script. The overlap restriction is not matching and does not establish balance. Results should be independently reviewed before submission.

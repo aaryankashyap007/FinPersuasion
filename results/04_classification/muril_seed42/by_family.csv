@@ -1,0 +1,10 @@
+split,family,macro_f1
+dev,lexical,0.6231688909348108
+dev,rhetorical,0.5141200774494965
+dev,epistemic,0.4222872119258446
+test,lexical,0.5838310126494971
+test,rhetorical,0.525643451588049
+test,epistemic,0.3700074455037055
+test_no_exact_overlap,lexical,0.5841978442786941
+test_no_exact_overlap,rhetorical,0.525643451588049
+test_no_exact_overlap,epistemic,0.3700074455037055
