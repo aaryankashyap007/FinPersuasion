@@ -1,0 +1,22 @@
+{
+  "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+  "models": [
+    "xlmr",
+    "muril"
+  ],
+  "lrs": [
+    2e-05,
+    5e-05
+  ],
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "epochs": 8,
+  "batch_size": 4,
+  "accum": 4,
+  "selection": "best validation macro F1; ties lower LR then earliest epoch",
+  "thresholds": "per-label validation F1",
+  "reference": "silver"
+}

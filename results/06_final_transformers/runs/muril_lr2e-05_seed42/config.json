@@ -1,0 +1,13 @@
+{
+  "model": "muril",
+  "model_id": "google/muril-base-cased",
+  "revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+  "seed": 42,
+  "lr": 2e-05,
+  "epochs": 8,
+  "batch_size": 4,
+  "accum": 4,
+  "max_length": 512,
+  "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+  "smoke": false
+}

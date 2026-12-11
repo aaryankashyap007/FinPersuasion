@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "128084361be2f4410edfba6462b6b3cdc5bb1cc02991b54c07ba07a751503c2d",
+  "test_truncation": {
+    "test": {
+      "turns": 1133,
+      "truncated": 19,
+      "max_tokens": 1161
+    }
+  },
+  "macro_f1_ci": [
+    0.6293303780284158,
+    0.7147519143652794
+  ],
+  "micro_f1_ci": [
+    0.7972931301627353,
+    0.8252959861391856
+  ],
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 43,
+  "bootstrap_unit": "episode",
+  "evaluation_gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "numpy": "2.4.6",
+  "sklearn": "1.6.1"
+}

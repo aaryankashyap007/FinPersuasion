@@ -1,0 +1,6 @@
+# Before publishing or linking in the paper
+
+- Review the public dataset with the supervising researcher for source rights, institutional ethics requirements and residual identifiability. The observed HF dataset has text and evidence spans; the current paper must not claim transcripts are withheld if they remain public. If authorization is not established, restrict access while resolving it, including any prior public revisions as appropriate.
+- Verify human provenance of each audit. Do not describe any AI-generated labels as human annotations. Keep separate confirmation and resolve the unusually identical 600 overlapping judgments. Do not claim the code can reproduce restricted human labels without their original inputs.
+- Choose a code license with the authors; no dataset license is inferred. Review the venue's anonymous submission requirements before posting identifiable links. Do not represent the paper as accepted.
+- Inspect your existing Git history and tracked files separately for secrets or private materials. `.gitignore` cannot remove already tracked files or history. No raw predictions or data should be staged by this package. Tag the actual released commit after review (e.g. `v2.0`), and use the exact verified URL/commit in the paper.

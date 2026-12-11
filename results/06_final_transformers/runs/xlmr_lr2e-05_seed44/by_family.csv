@@ -1,0 +1,7 @@
+split,family,macro_f1
+test,lexical,0.8563210261109441
+test,rhetorical,0.6418474412121741
+test,epistemic,0.5859486814415197
+test_no_exact_overlap,lexical,0.8562680682412321
+test_no_exact_overlap,rhetorical,0.6418474412121741
+test_no_exact_overlap,epistemic,0.5859486814415197

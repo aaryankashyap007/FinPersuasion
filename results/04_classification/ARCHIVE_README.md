@@ -1,2 +1,4 @@
+> Historical archive: not the final protocol or complete validation results. See the root README and current provenance.
+
 # Archived classification reference
 The historical six-model comparison and two transformer training runs are preserved here as aggregate results. Raw predictions and episode maps are excluded from the public repository. Transformer test metrics were previously independently recomputed from the supplied private predictions (1,133 segments / 14 episodes) and matched the archived values. The original training ZIP checksum differs from the saved run metadata; no bit-for-bit training reproduction is claimed. For new runs use `benchmarks/transformer.py` with compact v2; model revisions are pinned to archived metadata. Original classical training code is missing. Fresh reconstructed CPU results are in `results/reconstructed_classical/`. One seed; silver reference labels; no paired SVM-vs-transformer interval.

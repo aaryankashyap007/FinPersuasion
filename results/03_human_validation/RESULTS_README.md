@@ -1,3 +1,5 @@
+> Historical archive: not the final protocol or complete validation results. See the root README and current provenance.
+
 # FinPersuasion researcher annotation audit (private working package)
 
 The submitted workbook was converted to completed.csv and scored against compact v2 using the pre-existing sample_manifest.csv and score_validation.py. All 100 IDs, text and speaker fields matched the source. All 1,300 judgments were valid (843 negative, 372 positive, 85 uncertain). The 12 linguistic features had 1,103 jointly assessable label decisions out of 1,200; advice had 89 out of 100. Uncertain labels on either side were excluded feature-wise.

@@ -1,0 +1,20 @@
+{
+  "lexical": [
+    "direct_address",
+    "technical_terminology",
+    "necessity_modality"
+  ],
+  "rhetorical": [
+    "numerical_reasoning",
+    "risk_framing",
+    "benefit_framing",
+    "contrast",
+    "empathy"
+  ],
+  "epistemic": [
+    "hedging",
+    "high_certainty",
+    "knowledge_limitation",
+    "scenario_assumption"
+  ]
+}

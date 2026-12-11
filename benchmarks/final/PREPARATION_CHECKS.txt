@@ -1,0 +1,7 @@
+Local checks (no GPU training):
+- Real compact v2 archive validated: 93 episodes, 8,211 released rows, 11,529 evidence spans; screened train/dev/test 5,089/1,052/1,133; assessable labels 58,840/12,356/13,239.
+- Training weights equal archived GPU metadata for all 12 features.
+- Exact normalized overlap exclusion: 1,065 test rows retained.
+- CPU masked BCE gradient test: unknown labels contribute no gradient; metric functions tested with synthetic probabilities.
+- Python source compiled, notebook format validated; synthetic learning-rate selection, three-seed aggregation and three figures generated successfully (mock results excluded).
+- Colab GPU runtime and model downloads were not tested. Run the notebook smoke test first. No new experimental scores are supplied.

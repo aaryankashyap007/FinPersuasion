@@ -1,0 +1,42 @@
+{
+  "plan": {
+    "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+    "models": [
+      "xlmr",
+      "muril"
+    ],
+    "lrs": [
+      2e-05,
+      5e-05
+    ],
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": 8,
+    "batch_size": 4,
+    "accum": 4,
+    "selection": "best validation macro F1; ties lower LR then earliest epoch",
+    "thresholds": "per-label validation F1",
+    "reference": "silver"
+  },
+  "selected": {
+    "xlmr": {
+      "model": "xlmr",
+      "lr": 2e-05,
+      "seed": 42,
+      "best_epoch": 8,
+      "validation_macro_f1": 0.7381153850392866,
+      "checkpoint_sha256": "b72a5c28bef17e96c4c118f8d80b36ec04a3f9a7651d636169c290d0d2f71739"
+    },
+    "muril": {
+      "model": "muril",
+      "lr": 5e-05,
+      "seed": 42,
+      "best_epoch": 8,
+      "validation_macro_f1": 0.5304951928822191,
+      "checkpoint_sha256": "a88e23a9da33a3fbf9b2a78ff58c434df3cb8e238bac7ee0c669c07f39445343"
+    }
+  }
+}

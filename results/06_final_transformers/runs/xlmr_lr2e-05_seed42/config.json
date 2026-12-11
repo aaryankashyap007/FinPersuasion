@@ -1,0 +1,13 @@
+{
+  "model": "xlmr",
+  "model_id": "FacebookAI/xlm-roberta-base",
+  "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "seed": 42,
+  "lr": 2e-05,
+  "epochs": 8,
+  "batch_size": 4,
+  "accum": 4,
+  "max_length": 512,
+  "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+  "smoke": false
+}

@@ -28,3 +28,17 @@ __pycache__/
 .venv/
 .pytest_cache/
 .DS_Store
+
+# All private inputs, scratch outputs and downloaded snapshots
+**/private/
+/annotation/qwen/results/
+/benchmarks/final/compact_v2.zip
+*.parquet
+*.jsonl.gz
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.srt
+*.vtt
+*.mkv

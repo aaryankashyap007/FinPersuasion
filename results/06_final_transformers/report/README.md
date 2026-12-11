@@ -1,0 +1,3 @@
+# New transformer results
+
+Scores in CSVs are fractions (multiply by 100 for percentages). Three-seed sample SD and min–max summarize seed variability; episode bootstrap intervals describe test-episode sampling uncertainty within each seed, not across-seed uncertainty. All predictions agree/disagree with silver reference labels, not gold labels. The no-exact-overlap test subset excludes 68 normalized repeated texts; it is a sensitivity check, not a separate tuning set. The prior baseline table is archived and unchanged. Seed 42 participated in learning-rate selection; the 3-seed summary is not an independent estimate of hyperparameter-search variability.

@@ -1,0 +1,58 @@
+{
+  "model": "muril",
+  "model_id": "google/muril-base-cased",
+  "revision": "afd9f36c7923d54e97903922ff1b260d091d202f",
+  "seed": 44,
+  "lr": 5e-05,
+  "epochs": 8,
+  "batch_size": 4,
+  "accum": 4,
+  "max_length": 512,
+  "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+  "smoke": false,
+  "best_epoch": 1,
+  "best_validation": {
+    "macro_f1": 0.36524800121133266,
+    "micro_f1": 0.4466460938768881,
+    "micro_precision": 0.29736159169550175,
+    "micro_recall": 0.8969341161121983,
+    "macro_ap": 0.24129360961080581,
+    "assessments": 12356,
+    "positive": 1533
+  },
+  "positive_weights": {
+    "benefit_framing": 3.2799075848243056,
+    "contrast": 2.9377965093006253,
+    "direct_address": 1.1527971098465628,
+    "empathy": 4.345410348070411,
+    "hedging": 3.4841121441703162,
+    "high_certainty": 6.519541761409391,
+    "knowledge_limitation": 6.519541761409391,
+    "necessity_modality": 3.025084910602694,
+    "numerical_reasoning": 3.067776949397627,
+    "risk_framing": 4.228967945512225,
+    "scenario_assumption": 2.6417535442614413,
+    "technical_terminology": 1.4099111077345423
+  },
+  "truncation": {
+    "train": {
+      "turns": 5089,
+      "truncated": 50,
+      "max_tokens": 1414
+    },
+    "dev": {
+      "turns": 1052,
+      "truncated": 11,
+      "max_tokens": 1713
+    }
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "gpu": "Tesla T4",
+  "reference": "silver",
+  "checkpoint_sha256": "b763404b656f867a6e7509091f43057402d43fd776f2416fedde8bb6e072dca5",
+  "thresholds_sha256": "859a5e2e43620183a709f0b42591472b5e8c419477ba226a1e35c1ce7be0c1be"
+}

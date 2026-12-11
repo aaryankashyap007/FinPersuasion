@@ -1,0 +1,58 @@
+{
+  "model": "xlmr",
+  "model_id": "FacebookAI/xlm-roberta-base",
+  "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "seed": 42,
+  "lr": 2e-05,
+  "epochs": 8,
+  "batch_size": 4,
+  "accum": 4,
+  "max_length": 512,
+  "data_sha256": "bb0945da98c87216ef2b56c385921100bb4c3128d77614fda76da7fdc42240f4",
+  "smoke": false,
+  "best_epoch": 8,
+  "best_validation": {
+    "macro_f1": 0.7381153850392866,
+    "micro_f1": 0.8433179723502304,
+    "micro_precision": 0.8511627906976744,
+    "micro_recall": 0.8356164383561644,
+    "macro_ap": 0.767226918313645,
+    "assessments": 12356,
+    "positive": 1533
+  },
+  "positive_weights": {
+    "benefit_framing": 3.2799075848243056,
+    "contrast": 2.9377965093006253,
+    "direct_address": 1.1527971098465628,
+    "empathy": 4.345410348070411,
+    "hedging": 3.4841121441703162,
+    "high_certainty": 6.519541761409391,
+    "knowledge_limitation": 6.519541761409391,
+    "necessity_modality": 3.025084910602694,
+    "numerical_reasoning": 3.067776949397627,
+    "risk_framing": 4.228967945512225,
+    "scenario_assumption": 2.6417535442614413,
+    "technical_terminology": 1.4099111077345423
+  },
+  "truncation": {
+    "train": {
+      "turns": 5089,
+      "truncated": 57,
+      "max_tokens": 1602
+    },
+    "dev": {
+      "turns": 1052,
+      "truncated": 11,
+      "max_tokens": 1787
+    }
+  },
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.6",
+  "sklearn": "1.6.1",
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "gpu": "Tesla T4",
+  "reference": "silver",
+  "checkpoint_sha256": "b72a5c28bef17e96c4c118f8d80b36ec04a3f9a7651d636169c290d0d2f71739",
+  "thresholds_sha256": "1c844b58d90e01d909188e08f6b22304321551a718586aecc9c16296b6bbe22b"
+}
